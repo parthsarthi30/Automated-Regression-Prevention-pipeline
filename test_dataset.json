@@ -1,0 +1,55 @@
+[
+    {
+        "question": "How many devices can I sync my notes on with the free plan",
+        "answer": "The Free plan allows note syncing across up to 2 devices. Users who need to sync across more devices must upgrade to the Pro plan, which supports unlimited device sync.",
+        "context": "With the Free plan, you can sync your notes across up to 2 devices. For unlimited device syncing, you'd need to upgrade to the Pro plan."
+    },
+    {
+        "question": "Who can avail the student offer?",
+        "answer":"Anyone who is curently a registered student in the listed Institutions can avail the student offer by uploading a picture of their Valid ID",
+        "context":"There is a Discount for the users who are curretly studying in the institutions which have partnered with us. they must verify that they are students by uploading a picture of their College or School ID."
+    },
+    {
+        
+        "question": "How much does the Pro plan cost per month?",
+        "answer": "The Pro plan costs $8 per month, or $80 per year if billed annually.",
+        "context": "NoteFlow Pro is priced at $8/month on a monthly billing cycle. Users who choose annual billing pay $80/year, saving roughly two months' worth of subscription cost."
+
+    },
+    {
+        "question": "Can I get a refund if I cancel my subscription early?",
+        "answer": "Refunds are only available if you cancel within 7 days of your purchase. After that period, cancellations stop future billing but do not refund the current period.",
+        "context": "Users may request a full refund within 7 days of purchase. Cancellations made after the 7-day window will stop future charges but will not refund the current billing period."
+    },
+    {
+        "question": "Is there a limit to how many notes I can create on the free plan?",
+        "answer": "Yes, the Free plan allows up to 500 notes. Beyond that, you need to upgrade to Pro for unlimited notes.",
+        "context": "The Free plan supports a maximum of 500 notes per account. Once this limit is reached, users must upgrade to the Pro plan, which offers unlimited note storage."
+
+    },
+    {
+        "question": "Does NoteFlow work without an internet connection?",
+        "answer": "Yes, NoteFlow supports offline mode — notes created offline are automatically synced once you're back online.",
+        "context": "NoteFlow includes an offline mode that allows users to create and edit notes without an internet connection. Any changes made offline are automatically synced to the cloud once connectivity is restored."
+    },
+    {
+        "question": "What are the payment methods that I can use to purchase the Pro plan?",
+        "answer": "NOT",
+        "context": ""
+    },
+    {
+        "question": "Are there themes available in the Notes in the Free Plan of Noteflow",
+        "answer": "Yes there themes available in the free version of NoteFlow but the themes can only be used for 50 notes",
+        "context": "In Noteflow, the themes are various customization options including color options, fonts etc. which is mainly accessible for the pro plan but can be used in the free plan for upto 50 notes"
+    },
+    {
+        "question": "What is the weather like in tokyo?",
+        "answer": "This asnwer not available to the NoteFlow Documentation",
+        "context": ""
+    },
+    {
+        "question": "Does NoteFlow support two-factor authentication?",
+        "answer": "The available information does not mention two-factor authentication support.",
+        "context": "NoteFlow accounts are secured with standard email and password login. Users can reset their password via a verification link sent to their registered email."
+    }
+]
